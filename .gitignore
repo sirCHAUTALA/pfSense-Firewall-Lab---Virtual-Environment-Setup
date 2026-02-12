@@ -1,0 +1,78 @@
+# VirtualBox Files
+*.vdi
+*.vbox
+*.vbox-prev
+*.log
+*.vmdk
+*.vhd
+
+# pfSense Configuration Backups
+*.xml
+config-backup-*.xml
+
+# ISO Files
+*.iso
+
+# Temporary Files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Log Files
+*.log
+logs/
+
+# Documentation Build Files
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Compressed Files (except in releases)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Personal Notes
+notes.txt
+TODO.txt
+personal/
+
+# Secrets and Credentials
+secrets/
+passwords.txt
+credentials.txt
+*.key
+*.pem
+*.crt
+*.p12
+
+# Large Media Files (keep screenshots though)
+*.mp4
+*.avi
+*.mov
+*.mkv
